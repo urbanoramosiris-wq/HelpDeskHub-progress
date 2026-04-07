@@ -1,0 +1,116 @@
+/* ===========================
+   ESTILOS GENERALES
+   =========================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===========================
+   SIDEBAR
+   =========================== */
+.sidebar {
+    background: linear-gradient(180deg, #1e1e2f, #121212);
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+.sidebar h4 {
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+.sidebar .nav-link {
+    color: #ccc;
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 6px;
+    transition: all 0.2s ease;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.sidebar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #fff;
+}
+
+.sidebar .nav-link.active {
+    background-color: #4e73df;
+    color: #fff;
+}
+
+.sidebar .badge {
+    font-size: 0.7rem;
+    padding: 5px 8px;
+    border-radius: 10px;
+}
+
+/* ===========================
+   TABLES
+   =========================== */
+.table {
+    background-color: #fff;
+}
+
+.table th, .table td {
+    vertical-align: middle !important;
+}
+
+/* ===========================
+   CARDS (Tickets Queue)
+   =========================== */
+.card {
+    border-radius: 0.75rem;
+}
+
+.card-title a {
+    color: #212529;
+    font-weight: 600;
+}
+
+.card-title a:hover {
+    text-decoration: underline;
+}
+
+.card-text.text-truncate {
+    max-height: 2.5rem;
+    overflow: hidden;
+}
+
+.card .badge {
+    font-size: 0.75rem;
+}
+
+/* ===========================
+   ALERTS
+   =========================== */
+.alert {
+    border-radius: 0.5rem;
+}
+
+/* ===========================
+   BOTONES
+   =========================== */
+.btn-sm {
+    border-radius: 0.5rem;
+}
+
+/* ===========================
+   RESPONSIVE SIDEBAR
+   =========================== */
+@media (max-width: 768px) {
+    .sidebar {
+        min-height: auto;
+        padding: 0.5rem;
+    }
+}
